@@ -1,3 +1,3 @@
 Welcome to the EngineWiki wiki!
 
-[[各インスタンス抽象化]]
+[[アセット種別毎抽象化]]
