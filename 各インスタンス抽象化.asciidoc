@@ -1,0 +1,41 @@
+# PlantUML Editor
+
+@startuml
+
+abstract IPlatformMisc
+{
+}
+
+abstract IRenderer
+{
+}
+
+class RendererCommon
+{
+}
+
+abstract ITexture
+{
+}
+
+abstract IMaterial
+{
+}
+
+IPlatformMisc <|-- WindowsPlatformMisc
+IPlatformMisc <|-- AndroidPlatformMisc
+
+IRenderer <|-- DX12Renderer
+IRenderer <|-- VulkanRenderer
+
+ITexture <|-- DX12Texture
+IMaterial <|-- DX12Material
+
+IRenderer <.. RendererCommon
+IPlatformMisc <.. RendererCommon
+
+
+
+
+@enduml
+
